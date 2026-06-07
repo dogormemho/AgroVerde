@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AgroVerde — Educação sobre sustentabilidade, agricultura e preservação ambiental." />
+  <title>AgroVerde — Cultivando um Futuro Sustentável</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header" id="inicio">
+    <div class="header-inner">
+      <a href="#inicio" class="logo" aria-label="AgroVerde - Início">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">AgroVerde</span>
+      </a>
+      <nav class="nav" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#sustentabilidade" class="nav-link">Sustentabilidade</a></li>
+          <li><a href="#agricultura" class="nav-link">Agricultura</a></li>
+          <li><a href="#quiz" class="nav-link nav-link--cta">Quiz</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul>
+        <li><a href="#inicio" class="mobile-link">🌱 Início</a></li>
+        <li><a href="#sustentabilidade" class="mobile-link">♻️ Sustentabilidade</a></li>
+        <li><a href="#agricultura" class="mobile-link">🌾 Agricultura</a></li>
+        <li><a href="#quiz" class="mobile-link">📝 Quiz</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <div class="hero-leaf hero-leaf--1" aria-hidden="true">🍃</div>
+        <div class="hero-leaf hero-leaf--2" aria-hidden="true">🌿</div>
+        <div class="hero-leaf hero-leaf--3" aria-hidden="true">🍀</div>
+        <div class="hero-leaf hero-leaf--4" aria-hidden="true">🌱</div>
+      </div>
+      <div class="hero-content">
+        <span class="hero-badge">🌍 Educação Ambiental</span>
+        <h1 class="hero-title" id="hero-title">
+          Cultivando um Futuro<br>
+          <span class="hero-title--accent">Mais Sustentável</span>
+        </h1>
+        <p class="hero-text">
+          A agricultura sustentável é a chave para alimentar o planeta sem destruí-lo.
+          Aprenda como práticas responsáveis no campo protegem o meio ambiente,
+          conservam os recursos naturais e garantem alimentos saudáveis para as próximas gerações.
+        </p>
+        <a href="#quiz" class="btn btn--primary hero-btn">
+          <span>Testar Meus Conhecimentos</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <div class="hero-stats" aria-label="Estatísticas">
+          <div class="stat">
+            <span class="stat-num">10</span>
+            <span class="stat-label">Perguntas</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">5</span>
+            <span class="stat-label">Temas</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Gratuito</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-text">Role para explorar</span>
+        <span class="scroll-arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- ===== SUSTENTABILIDADE ===== -->
+    <section class="section" id="sustentabilidade" aria-labelledby="sust-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">♻️ Práticas Essenciais</span>
+          <h2 class="section-title" id="sust-title">Sustentabilidade</h2>
+          <p class="section-subtitle">Conheça as práticas fundamentais para preservar nosso planeta e garantir um futuro equilibrado.</p>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">💧</div>
+            <h3 class="card-title">Economia de Água</h3>
+            <p class="card-text">A água é um recurso finito. Técnicas como irrigação por gotejamento, captação de água da chuva e reuso de águas cinzas reduzem o desperdício em até 70%, garantindo produtividade sem esgotar os aquíferos.</p>
+            <div class="card-footer">
+              <span class="card-tag">Recursos Hídricos</span>
+            </div>
+          </article>
+
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🌍</div>
+            <h3 class="card-title">Preservação do Solo</h3>
+            <p class="card-text">O solo fértil é a base de toda a produção agrícola. Práticas como plantio direto, rotação de culturas e adubação orgânica mantêm a estrutura do solo, previnem a erosão e conservam microrganismos essenciais.</p>
+            <div class="card-footer">
+              <span class="card-tag">Conservação</span>
+            </div>
+          </article>
+
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🔄</div>
+            <h3 class="card-title">Reciclagem e Reutilização</h3>
+            <p class="card-text">Transformar resíduos orgânicos em composto diminui o lixo enviado a aterros e enriquece o solo naturalmente. Embalagens reutilizáveis e compostagem são práticas que fecham o ciclo sustentável da produção.</p>
+            <div class="card-footer">
+              <span class="card-tag">Resíduos</span>
+            </div>
+          </article>
+
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">☀️</div>
+            <h3 class="card-title">Energia Renovável no Campo</h3>
+            <p class="card-text">Painéis solares, biodigestores e turbinas eólicas estão transformando as propriedades rurais em produtoras de energia limpa. Essa transição reduz custos, diminui emissões de CO₂ e torna o campo mais independente.</p>
+            <div class="card-footer">
+              <span class="card-tag">Energia Limpa</span>
+            </div>
+          </article>
+
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🦋</div>
+            <h3 class="card-title">Proteção da Biodiversidade</h3>
+            <p class="card-text">A diversidade de espécies garante a estabilidade dos ecossistemas. Manter áreas de preservação, usar corredores ecológicos e evitar agrotóxicos são formas de proteger polinizadores, aves e animais essenciais à agricultura.</p>
+            <div class="card-footer">
+              <span class="card-tag">Ecossistemas</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AGRICULTURA ===== -->
+    <section class="section section--alt" id="agricultura" aria-labelledby="agri-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">🌾 Conhecimento do Campo</span>
+          <h2 class="section-title" id="agri-title">Agricultura</h2>
+          <p class="section-subtitle">Descubra como a agricultura moderna une tradição, ciência e responsabilidade para alimentar o mundo.</p>
+        </div>
+        <div class="cards-grid cards-grid--agri" role="list">
+
+          <article class="card card--agri" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🌱</div>
+            <h3 class="card-title">Agricultura Sustentável</h3>
+            <p class="card-text">Produzir alimentos de forma sustentável significa atender às necessidades do presente sem comprometer as gerações futuras. Integra práticas agroecológicas, respeito ao meio ambiente e viabilidade econômica para o produtor.</p>
+            <div class="card-footer">
+              <span class="card-tag">Agroecologia</span>
+            </div>
+          </article>
+
+          <article class="card card--agri" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">👨‍🌾</div>
+            <h3 class="card-title">Agricultura Familiar</h3>
+            <p class="card-text">Responsável por mais de 70% dos alimentos que chegam à mesa dos brasileiros, a agricultura familiar é pilar da segurança alimentar. Pequenos produtores cultivam com diversidade, tradição e proximidade com a terra.</p>
+            <div class="card-footer">
+              <span class="card-tag">Segurança Alimentar</span>
+            </div>
+          </article>
+
+          <article class="card card--agri" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🤖</div>
+            <h3 class="card-title">Tecnologia no Campo</h3>
+            <p class="card-text">Drones, sensores de solo, inteligência artificial e máquinas de precisão estão revolucionando a agricultura. Essas tecnologias aumentam a produtividade, reduzem o uso de insumos e tornam a gestão rural mais eficiente e inteligente.</p>
+            <div class="card-footer">
+              <span class="card-tag">Agrotecnologia</span>
+            </div>
+          </article>
+
+          <article class="card card--agri" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🥦</div>
+            <h3 class="card-title">Produção de Alimentos Saudáveis</h3>
+            <p class="card-text">Alimentos produzidos com menos agrotóxicos, com solo saudável e sem manipulação excessiva chegam mais nutritivos e seguros ao consumidor. A produção orgânica e agroecológica cresce como alternativa de qualidade e saúde.</p>
+            <div class="card-footer">
+              <span class="card-tag">Saúde e Nutrição</span>
+            </div>
+          </article>
+
+          <article class="card card--agri" role="listitem" tabindex="0">
+            <div class="card-icon" aria-hidden="true">🤝</div>
+            <h3 class="card-title">Agronegócio Responsável</h3>
+            <p class="card-text">O agronegócio sustentável integra produção eficiente com responsabilidade social e ambiental. Rastreabilidade, certificações, respeito às leis ambientais e valorização dos trabalhadores rurais são marcas de um setor comprometido com o futuro.</p>
+            <div class="card-footer">
+              <span class="card-tag">ESG no Campo</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section class="section section--quiz" id="quiz" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">📝 Teste seus Conhecimentos</span>
+          <h2 class="section-title" id="quiz-title">Quiz AgroVerde</h2>
+          <p class="section-subtitle">10 perguntas sobre sustentabilidade, agricultura e meio ambiente. Pronto para o desafio?</p>
+        </div>
+
+        <!-- TELA INICIAL DO QUIZ -->
+        <div class="quiz-start" id="quizStart">
+          <div class="quiz-start-card">
+            <div class="quiz-start-icon" aria-hidden="true">🌿</div>
+            <h3>Bem-vindo ao Quiz AgroVerde!</h3>
+            <p>Teste seu conhecimento sobre sustentabilidade, agricultura e meio ambiente com 10 perguntas de múltipla escolha.</p>
+            <ul class="quiz-rules">
+              <li>✅ 10 perguntas de múltipla escolha</li>
+              <li>✅ Feedback imediato após cada resposta</li>
+              <li>✅ Explicação educativa em cada questão</li>
+              <li>✅ Resultado personalizado ao final</li>
+            </ul>
+            <button class="btn btn--primary btn--large" id="startQuizBtn">
+              Iniciar Quiz 🚀
+            </button>
+          </div>
+        </div>
+
+        <!-- ÁREA DO QUIZ -->
+        <div class="quiz-area" id="quizArea" aria-live="polite" hidden>
+
+          <!-- Barra de Progresso -->
+          <div class="quiz-meta">
+            <div class="quiz-progress-info">
+              <span id="questionCounter">Pergunta 1 de 10</span>
+              <span id="scoreCounter">✅ 0 acertos</span>
+            </div>
+            <div class="progress-bar-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="Progresso do quiz" id="progressBarWrap">
+              <div class="progress-bar" id="progressBar"></div>
+            </div>
+          </div>
+
+          <!-- Pergunta -->
+          <div class="question-card" id="questionCard">
+            <div class="question-header">
+              <span class="question-badge" id="questionBadge">1</span>
+              <span class="question-theme" id="questionTheme"></span>
+            </div>
+            <h3 class="question-text" id="questionText"></h3>
+            <div class="options-grid" id="optionsGrid" role="radiogroup" aria-labelledby="questionText"></div>
+            <div class="feedback" id="feedback" aria-live="polite" hidden>
+              <div class="feedback-icon" id="feedbackIcon" aria-hidden="true"></div>
+              <div class="feedback-content">
+                <p class="feedback-status" id="feedbackStatus"></p>
+                <p class="feedback-explain" id="feedbackExplain"></p>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--next" id="nextBtn" hidden>
+              Próxima Pergunta →
+            </button>
+          </div>
+
+        </div>
+
+        <!-- RESULTADO FINAL -->
+        <div class="quiz-result" id="quizResult" hidden>
+          <div class="result-card">
+            <div class="result-icon" id="resultIcon" aria-hidden="true"></div>
+            <h3 class="result-title" id="resultTitle"></h3>
+            <div class="result-score">
+              <span class="result-num" id="resultScore"></span>
+              <span class="result-total">/10</span>
+            </div>
+            <div class="result-percent-wrap">
+              <div class="result-percent-bar">
+                <div class="result-percent-fill" id="resultFill"></div>
+              </div>
+              <span class="result-percent-label" id="resultPercent"></span>
+            </div>
+            <p class="result-message" id="resultMessage"></p>
+            <button class="btn btn--primary btn--large" id="retryBtn">
+              🔄 Refazer Quiz
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">🌿 AgroVerde</span>
+        <p class="footer-tagline">Incentivando práticas sustentáveis para um futuro melhor.</p>
+      </div>
+      <div class="footer-nav" aria-label="Links do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#agricultura">Agricultura</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="footerYear"></span> AgroVerde — Todos os direitos reservados.</p>
+        <p class="footer-message">🌳 Preservar hoje é garantir o amanhã.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
